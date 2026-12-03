@@ -50,7 +50,14 @@ Entities are logically categorized to ensure a streamlined user interface and ef
 
 ## 🚀 Installation & Deployment
 
-### Recommended: HACS Deployment
+### Home Assistant 2026.11 and later: Marketplace
+
+1. Open **Settings** > **Marketplace** and select **Add from link**.
+2. Enter `https://github.com/Syax89/geotab-hacs-integration` and select **Add**. Connect GitHub if prompted. If asked for the repository type, select **Integration**.
+3. Open **Geotab** in the Marketplace and select **Install**.
+4. Restart Home Assistant, then follow the [configuration steps](#-configuration).
+
+### Home Assistant 2024.11 to 2026.10: HACS
 
 1. Navigate to **HACS** > **Integrations**.
 2. Select the overflow menu (three dots) and choose **Custom repositories**.
